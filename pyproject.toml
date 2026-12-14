@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-thermal-calc"
+version = "0.1.0"
+description = "Coupled electro-thermal loss solver for SiC/MOSFET inverters and forced-convection heatsink estimator"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "Frank-amber" }]
+
+[project.scripts]
+thermal-calc = "power_thermal_calc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
